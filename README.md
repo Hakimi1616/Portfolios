@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="C:\Users\Ziyach\Pictures\profie.ipg.jpg" alt="Elnatan Wuletaw" width="180" height="180" style="border-radius: 50%; object-fit: cover;">
+  <img src="profile.jpg" alt="Elnatan Wuletaw" width="180" height="180" style="border-radius: 50%; object-fit: cover;">
 </p>
 
 <h1 align="center">🌌 Elnatan Wuletaw</h1>
@@ -27,9 +27,9 @@ I am **Elnatan Wuletaw**, widely known as **GHOST IN THE MACHINE**, a 4th-year S
 
 My approach combines technical rigor with aesthetic precision, ensuring every system I build is functional, secure, and delivers a world-class user experience.
 
-* **Mindset:** *"INVISIBLE but ALWAYS INSIDE THE SYSTEM — FEAR IS JUST A SYSTEM ERROR."*
-* **Goal:** Solve complex real-world problems so users don't just read about the change — they feel the system shift.
-* **Focus Areas:** Full-Stack Development • Web Design • Video Editing • Systems Architecture
+- **Mindset:** *"INVISIBLE but ALWAYS INSIDE THE SYSTEM — FEAR IS JUST A SYSTEM ERROR."*
+- **Goal:** Solve complex real-world problems so users don't just read about the change — they feel the system shift.
+- **Focus Areas:** Full-Stack Development • Web Design • Video Editing • Systems Architecture
 
 ---
 
@@ -47,13 +47,13 @@ My approach combines technical rigor with aesthetic precision, ensuring every sy
 
 ### 🏥 HEALTH Enterprise (ERP)
 A robust Hospital Management System built with Java GUI (Swing), integrating **Doctors**, **Pharmacists**, and **Accountants** into a single synchronized workflow.
-* **Key Features:** Real-time room booking and automated medical billing.
-* **Tech:** `Java` `OOP Principles` `Data Sync Logic`
+- **Key Features:** Real-time room booking and automated medical billing.
+- **Tech:** `Java` `OOP Principles` `Data Sync Logic`
 
 ### 💻 Elnatan Hardware Office (Elnatan HQ)
 A premium e-commerce interface engineered for high-end tech components and visual storytelling.
-* **Key Features:** Modern **Glassmorphism** UI and responsive Bento-grid layout.
-* **Tech:** `HTML5` `Tailwind CSS` `JavaScript ES6` `React` `Node.js`
+- **Key Features:** Modern **Glassmorphism** UI and responsive Bento-grid layout.
+- **Tech:** `HTML5` `Tailwind CSS` `JavaScript ES6` `React` `Node.js`
 
 ---
 
@@ -71,12 +71,12 @@ A premium e-commerce interface engineered for high-end tech components and visua
 ## 🤝 Contact With Me
 If you are looking for a software architect, developer, designer, or editor for collaboration or hire, let's connect:
 
-* **Phone:** [+251 969 216 419](tel:+251969216419)
-* **WhatsApp:** [+251 969216419](https://wa.me/251969216419)
-* **Telegram:** [@Elnatan1616](https://t.me/Elnatan1616)
-* **Instagram:** [@elnatan_16](https://instagram.com/elnatan_16)
-* **TikTok:** [@elnatan520](https://tiktok.com/@elnatan520)
-* **GitHub:** [hakimi1616](https://github.com/hakimi1616)
+- **Phone:** [+251 969 216 419](tel:+251969216419)
+- **WhatsApp:** [+251 969216419](https://wa.me/251969216419)
+- **Telegram:** [@Elnatan1616](https://t.me/Elnatan1616)
+- **Instagram:** [@elnatan_16](https://instagram.com/elnatan_16)
+- **TikTok:** [@elnatan520](https://tiktok.com/@elnatan520)
+- **GitHub:** [hakimi1616](https://github.com/hakimi1616)
 
 ---
 
