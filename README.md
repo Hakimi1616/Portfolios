@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile.jpg" alt="Elnatan Wuletaw" width="180" height="180" style="border-radius: 50%; object-fit: cover;">
+  <img src="profile.jpg" alt="Elnatan Wuletaw" width="180" />
 </p>
 
 <h1 align="center">🌌 Elnatan Wuletaw</h1>
@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://hakimi1616.github.io/" target="_blank">
+  <a href="https://hakimi1616.github.io/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Site-6366f1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Portfolio">
   </a>
-  <a href="https://github.com/hakimi1616" target="_blank">
+  <a href="https://github.com/hakimi1616" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/GitHub-hakimi1616-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="https://t.me/Elnatan1616" target="_blank">
+  <a href="https://t.me/Elnatan1616" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Telegram-@Elnatan1616-2dd4bf?style=for-the-badge&logo=telegram&logoColor=0f172a" alt="Telegram">
   </a>
 </p>
@@ -72,7 +72,7 @@ A premium e-commerce interface engineered for high-end tech components and visua
 If you are looking for a software architect, developer, designer, or editor for collaboration or hire, let's connect:
 
 - **Phone:** [+251 969 216 419](tel:+251969216419)
-- **WhatsApp:** [+251 969216419](https://wa.me/251969216419)
+- **WhatsApp:** [+251 930 547 901](https://wa.me/251930547901)
 - **Telegram:** [@Elnatan1616](https://t.me/Elnatan1616)
 - **Instagram:** [@elnatan_16](https://instagram.com/elnatan_16)
 - **TikTok:** [@elnatan520](https://tiktok.com/@elnatan520)
