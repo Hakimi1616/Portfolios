@@ -35,8 +35,9 @@
         }
 
         .glass-card {
-            background: rgba(15, 23, 42, 0.6);
+            background: rgba(15, 23, 42, 0.65);
             backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.08);
             transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
         }
@@ -113,21 +114,21 @@
                 </span>
             </div>
 
-            <h2 class="text-5xl sm:text-6xl md:text-8xl font-black mb-8 tracking-tighter leading-[0.95]">
+            <h1 class="text-5xl sm:text-6xl md:text-8xl font-black mb-8 tracking-tighter leading-[0.95]">
                 THE AIM <br> <span class="gradient-text">"FIX PEOPLE'S PROBLEM".</span>
-            </h2>
+            </h1>
 
-            <h1 class="text-slate-400 text-base md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed">
+            <p class="text-slate-400 text-base md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed">
                 Hi, I'm <span class="text-white font-bold">Elnatan Wuletaw</span>, a 
                 <span class="text-white font-bold underline decoration-brand underline-offset-4">4th year Software Engineering student</span>. 
                 Full-Stack Developer, Web Designer, and Video Editor specializing in high-concurrency systems and aesthetic user interfaces.
-            </h1>
+            </p>
 
             <div class="flex flex-wrap justify-center gap-4 md:gap-6">
                 <a href="#projects" class="group bg-white text-slate-950 px-8 md:px-10 py-4 rounded-2xl font-black transition-all hover:scale-105 flex items-center gap-3">
                     EXPLORE WORK <i class="fas fa-arrow-right text-sm transition-transform group-hover:translate-x-1"></i>
                 </a>
-                <a href="https://github.com/hakimi1616" target="_blank" class="glass-card px-8 md:px-10 py-4 rounded-2xl font-black hover:bg-white/5 transition flex items-center gap-3">
+                <a href="https://github.com/hakimi1616" target="_blank" rel="noopener noreferrer" class="glass-card px-8 md:px-10 py-4 rounded-2xl font-black hover:bg-white/5 transition flex items-center gap-3">
                     <i class="fab fa-github"></i> REPOSITORIES
                 </a>
             </div>
@@ -236,11 +237,11 @@
             </h2>
             
             <div class="flex justify-center flex-wrap gap-6 md:gap-8 text-3xl mb-10">
-                <a href="https://github.com/hakimi1616" target="_blank" class="text-slate-400 hover:text-white transition" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://t.me/Elnatan1616" target="_blank" class="text-slate-400 hover:text-blue-400 transition" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
-                <a href="https://instagram.com/haki_mi1122" target="_blank" class="text-slate-400 hover:text-pink-500 transition" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="https://tiktok.com/@elnatan520" target="_blank" class="text-slate-400 hover:text-cyan-400 transition" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-                <a href="https://wa.me/251930547901" target="_blank" class="text-slate-400 hover:text-green-500 transition" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://github.com/hakimi1616" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transition" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://t.me/Elnatan1616" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-blue-400 transition" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                <a href="https://instagram.com/elnatan_16" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-pink-500 transition" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://tiktok.com/@elnatan520" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-cyan-400 transition" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://wa.me/251969216419" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-green-500 transition" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
             </div>
 
             <a href="tel:+251969216419" class="inline-flex items-center gap-3 glass-card px-8 py-4 rounded-2xl font-bold text-white hover:border-brand mb-14">
@@ -261,7 +262,6 @@
     </button>
 
     <script>
-        // Mobile Menu Toggle
         const menuBtn = document.getElementById('menuBtn');
         const mobileMenu = document.getElementById('mobileMenu');
         menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
@@ -269,7 +269,6 @@
             link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
         });
 
-        // Scroll to Top
         const scrollTopBtn = document.getElementById('scrollTopBtn');
         window.addEventListener('scroll', () => {
             scrollTopBtn.classList.toggle('hidden', window.scrollY < 400);
