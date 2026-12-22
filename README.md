@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile.jpg" alt="Elnatan Wuletaw" width="180" height="180" style="border-radius: 50%; object-fit: cover;">
+  <img src="C:\Users\Ziyach\Pictures\profie.ipg.jpg" alt="Elnatan Wuletaw" width="180" height="180" style="border-radius: 50%; object-fit: cover;">
 </p>
 
 <h1 align="center">🌌 Elnatan Wuletaw</h1>
